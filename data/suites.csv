@@ -1,11 +1,11 @@
 "Status","Start Time","Stop Time","Duration in ms","Parent Suite","Suite","Sub Suite","Test Class","Test Method","Name","Description"
-"failed","Mon Dec 07 09:18:08 UTC 2026","Mon Dec 07 09:18:08 UTC 2026","0","web.tests","test_login","","","","test_login_success[chromium]","
+"failed","Tue Dec 08 11:32:16 UTC 2026","Tue Dec 08 11:32:16 UTC 2026","0","web.tests","test_login","","","","test_login_success[chromium]","
     Test login scenario:
     - Reuses session storage state
     - Navigates to eSuite
     - Asserts dashboard greeting 'Welcome Back,' is displayed
     "
-"failed","Mon Dec 07 09:17:42 UTC 2026","Mon Dec 07 09:17:42 UTC 2026","0","web.tests","test_company","","","","test_create_company_and_verify_detail[chromium]","
+"failed","Tue Dec 08 11:31:51 UTC 2026","Tue Dec 08 11:31:51 UTC 2026","0","web.tests","test_company","","","","test_create_company_and_verify_detail[chromium]","
     Test Create Company & Tier 2 Field-by-Field Verification & Cleanup:
     1. Generate test data (deterministic fallback or AI schema-validated).
     2. Attach test data used to Allure report.
